@@ -1,6 +1,6 @@
 # Unsure items, waiting for JP
 
-Moved here whole and unchanged on 2026-10-17 from the top of `C:\Users\jkpxb\code\Project Slowlight`, during the move into the project template. Each item holds content found nowhere else: its files were hashed as git blobs and compared with every object in the repository's history (`git rev-list --objects --all --reflog`, 116 blobs) and with every file kept in the repository folder. Whether that content still matters is JP's call.
+Moved here whole and unchanged on 2026-10-17 from the top of `C:\Users\jkpxb\orrery-code\Project Slowlight`, during the move into the project template. Each item holds content found nowhere else: its files were hashed as git blobs and compared with every object in the repository's history (`git rev-list --objects --all --reflog`, 116 blobs) and with every file kept in the repository folder. Whether that content still matters is JP's call.
 
 Do not `git add` the 5 items below: the repository is public, and they include an 81,446,196-byte installer and `slowlightappv2\` at 572,917,768 bytes, 569,173,480 of them in `slowlight\node_modules\`. Since 2026-10-17 git ignores all 5 through the lines `review/unsure/*` and `!review/unsure/README.md` in `.git\info\exclude`, a rule local to this clone that is not committed. That rule leaves this README.md visible to git, so `git status` lists it and it goes into the repository when the records are committed, while `git add -A` and `git status` skip the items.
 
