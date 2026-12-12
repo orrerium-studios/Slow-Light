@@ -100,7 +100,6 @@ Orrerium Studios project, moved into the `orrerium-project-template` layout on 2
 | `docs\DECISIONS.md` | The decision log: date, JP's words verbatim, the ruling taken. |
 | `docs\PROPOSALS.md` | Proposals waiting for JP's ruling, each citing its industry standard. |
 | `DEFINITION_OF_DONE.md` | The steps, tools and pass criteria that make a deliverable done in this project. |
-| The assistant's project rules | This project's rules for the assistant, on top of the studio standards. |
 | `scripts\verify_structure.py` | Fails loudly when any of the above is missing or has drifted from the template. |
 
 Release branch: `main` (GitHub Pages and the CI builds run from it). Working branch: `working`. Only `main` is built and shipped, and only after JP approves the merge.

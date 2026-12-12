@@ -1,6 +1,6 @@
 {
  "name": "orrerium-project-template",
- "version": "1.0.2",
+ "version": "1.2.0",
  "required": [
   "README.md",
   "DEFINITION_OF_DONE.md",
